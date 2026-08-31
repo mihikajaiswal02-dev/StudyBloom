@@ -1,0 +1,11 @@
+{
+  "name": "StudyBloom",
+  "short_name": "StudyBloom",
+  "description": "Grow your knowledge. Watch it bloom.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f0df",
+  "theme_color": "#274632",
+  "orientation": "portrait"
+}
